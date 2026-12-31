@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Karthik%20Prakash&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=AI%2FML%20Engineer%20%C2%B7%20RAG%20%26%20LLM%20Pipelines%20%C2%B7%20AI%20Security&descAlignY=60&descSize=16" alt="Karthik Prakash banner" width="100%" />
+<img src="./assets/banner.svg" alt="Karthik Prakash banner" width="100%" />
 
 <a href="https://github.com/KarthikPrakash7"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=36BCF7&center=true&vCenter=true&width=600&lines=Building+production+RAG+pipelines;Defending+LLMs+against+prompt+injection;Shipping+secure+MLOps;Based+in+Amsterdam+%F0%9F%87%B3%F0%9F%87%B1" alt="Typing tagline" /></a>
 
@@ -89,5 +89,5 @@ An early-stage research pipeline comparing vision-language and object-detection 
 - 🎓 Preparing for the IBM watsonx Generative AI Engineer Associate certification.
 
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=100&section=footer" alt="footer" width="100%" />
+<img src="./assets/footer.svg" alt="" width="100%" />
 </div>
