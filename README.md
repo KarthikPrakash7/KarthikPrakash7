@@ -86,7 +86,7 @@ An early-stage research pipeline comparing vision-language and object-detection 
 
 - 🛡️ Adding prompt-injection defences, document-level access control and security evaluations to rag-as-dbms.
 - 🔴 Building a red-teaming harness that tests LLM applications against the OWASP Top 10 for LLM Applications.
-- 🎓 Preparing for the IBM watsonx Generative AI Engineer Associate certification.
+- 🎓 Preparing for the [AWS Certified Machine Learning Engineer – Associate](https://aws.amazon.com/certification/certified-machine-learning-engineer-associate/) certification.
 
 <div align="center">
 <img src="./assets/footer.svg" alt="" width="100%" />
